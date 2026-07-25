@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plastigoma — Bicicletería | Repuestos, Bicicletas e Indumentaria</title>
+<meta name="description" content="Plastigoma, bicicletería con 50 años de trayectoria en San Rafael, Mendoza. Repuestos, bicicletas armadas e indumentaria de ciclismo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<!-- ====== HEADER ====== -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#inicio" class="brand">
+      <img src="images/logo.png" alt="Plastigoma" class="brand-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline'">
+      <span class="brand-text" style="display:none">PLASTIGOMA</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#inicio">Inicio</a>
+      <details class="nav-dropdown">
+        <summary>Repuestos</summary>
+        <ul class="nav-submenu" id="navSubRepuestos"><!-- generado por script.js --></ul>
+      </details>
+      <a href="#bicicletas-armadas">Bicicletas armadas</a>
+      <details class="nav-dropdown">
+        <summary>Indumentaria</summary>
+        <ul class="nav-submenu" id="navSubIndumentaria"><!-- generado por script.js --></ul>
+      </details>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="https://wa.me/5492604401250" class="nav-cta" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- ====== HERO ====== -->
+  <section class="hero" id="inicio">
+    <div class="hero-inner">
+      <div class="stamp" aria-hidden="true">
+        <span>50</span>
+        <small>AÑOS</small>
+      </div>
+      <p class="eyebrow">Bicicletería en San Rafael, Mendoza</p>
+      <h1>PLASTIGOMA</h1>
+      <p class="hero-copy">Somos una bicicletería con 50 años de trayectoria, especializada en el armado, reparación y venta de bicicletas y repuestos.</p>
+      <div class="hero-actions">
+        <a href="https://wa.me/5492604401250" class="btn btn-primary" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+        <a href="#repuestos" class="btn btn-ghost">Ver catálogo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== BÚSQUEDA ====== -->
+  <section class="search-section">
+    <p class="search-eyebrow">Navegá entre nuestros productos</p>
+    <h2>Encontrá tu producto</h2>
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Buscar por nombre, ej: freno, casco, cubierta..." aria-label="Buscar productos">
+    </div>
+    <div class="search-results" id="searchResults" hidden></div>
+  </section>
+
+  <!-- ====== UBICACIÓN Y HORARIOS (siempre visible en la home) ====== -->
+  <section class="location-section" id="ubicacion">
+    <div class="section-head">
+      <h2>Ubicación y horarios</h2>
+      <p>Te esperamos en el local.</p>
+    </div>
+    <div class="location-grid">
+      <div class="location-info">
+        <dl>
+          <dt>Horarios</dt>
+          <dd class="hours">
+            Lunes a viernes<br>8:30–12:30 · 16:30–20:30<br><br>
+            Sábados<br>9:00–13:00 · 16:30–20:30
+          </dd>
+          <dt>Dirección</dt>
+          <dd>Nicolás Avellaneda 41, San Rafael, Mendoza</dd>
+          <dt>WhatsApp</dt>
+          <dd><a href="https://wa.me/5492604401250" target="_blank" rel="noopener">+54 9 260 440-1250</a></dd>
+          <dt>Instagram</dt>
+          <dd><a href="https://www.instagram.com/plastigoma_bicipartes" target="_blank" rel="noopener">@plastigoma_bicipartes</a></dd>
+        </dl>
+        <a href="https://wa.me/5492604401250" class="btn btn-primary" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+      </div>
+      <div class="location-map">
+        <iframe
+          title="Ubicación de Plastigoma en el mapa"
+          src="https://www.google.com/maps?q=Nicol%C3%A1s+Avellaneda+41,+San+Rafael,+Mendoza,+Argentina&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <a class="map-fallback" href="https://maps.app.goo.gl/9rDg3j3x1zCqxaxY6" target="_blank" rel="noopener">📍 Abrir en Google Maps</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== NAVEGADOR DE CATEGORÍAS Y CATÁLOGO ======
+       Oculto por defecto: solo se muestra al buscar un producto
+       o al entrar desde el menú (☰) de arriba. -->
+  <div id="catalogArea">
+    <nav class="category-tags" aria-label="Categorías principales">
+      <a href="#repuestos" class="tag-chip">
+        <span class="tag-hole" aria-hidden="true"></span>Repuestos
+      </a>
+      <a href="#bicicletas-armadas" class="tag-chip">
+        <span class="tag-hole" aria-hidden="true"></span>Bicicletas armadas
+      </a>
+      <a href="#indumentaria" class="tag-chip">
+        <span class="tag-hole" aria-hidden="true"></span>Indumentaria
+      </a>
+    </nav>
+
+    <!-- ====== REPUESTOS (con subcategorías en acordeón) ====== -->
+    <section class="category-section" id="repuestos" data-category="repuestos">
+      <div class="section-head">
+        <h2>Repuestos</h2>
+        <p>Elegí una subcategoría para ver los productos disponibles.</p>
+      </div>
+      <div class="accordion" id="accordion-repuestos"><!-- generado por script.js --></div>
+    </section>
+
+    <!-- ====== BICICLETAS ARMADAS (grilla directa, sin subcategorías) ====== -->
+    <section class="category-section alt" id="bicicletas-armadas" data-category="bicicletas-armadas">
+      <div class="section-head">
+        <h2>Bicicletas armadas</h2>
+        <p>Modelos armados y listos para salir a rodar.</p>
+      </div>
+      <div class="product-grid" id="grid-bicicletas-armadas"><!-- generado por script.js --></div>
+    </section>
+
+    <!-- ====== INDUMENTARIA (con subcategorías en acordeón) ====== -->
+    <section class="category-section" id="indumentaria" data-category="indumentaria">
+      <div class="section-head">
+        <h2>Indumentaria</h2>
+        <p>Ropa y accesorios para salir a rodar.</p>
+      </div>
+      <div class="accordion" id="accordion-indumentaria"><!-- generado por script.js --></div>
+    </section>
+  </div>
+
+</main>
+
+<!-- ====== FOOTER ====== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">PLASTIGOMA</div>
+    <p>50 años armando, reparando y equipando bicicletas en San Rafael, Mendoza.</p>
+    <div class="footer-links">
+      <a href="https://wa.me/5492604401250" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.instagram.com/plastigoma_bicipartes" target="_blank" rel="noopener">Instagram</a>
+      <a href="#ubicacion">Ubicación</a>
+    </div>
+    <p class="fine-print">© <span id="year"></span> Plastigoma. Catálogo digital.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
